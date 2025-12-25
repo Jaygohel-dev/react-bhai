@@ -1,0 +1,23 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+html,
+body{
+  height: 100%;
+  width: 100%;
+  background-color: #111;
+  color: #fff;
+}
+.card{
+  padding: 30px;
+  margin: 20px;
+  border-radius: 20px;
+  background-color: blue;
+}
+.Nav{
+  background-color: red;
+  padding: 5px;
+}
